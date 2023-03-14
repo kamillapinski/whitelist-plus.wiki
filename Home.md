@@ -1,0 +1,1 @@
+Whitelist Plus is a simple whitelist plugin for PaperMC.
